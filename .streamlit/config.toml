@@ -1,0 +1,21 @@
+# Hide built-in navigation because ui/common.py builds the sidebar.
+[client]
+showSidebarNavigation = false
+
+# Use the same colors and widget borders on every page.
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+baseRadius = "0.65rem"
+showWidgetBorder = true
+
+# Keep text readable against the dark sidebar.
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F8FAFC"
+primaryColor = "#93C5FD"
